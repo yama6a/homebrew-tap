@@ -5,32 +5,32 @@ class Stbox < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/yama6a/homebrew-tap/releases/download/stbox-5.1.34"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "72a073379497f3572040f8ae93ead49b827493a12878f5697709d89506c9a561"
-    sha256 cellar: :any_skip_relocation, ventura:      "f4b7b093333e767a343556b71771a68773351d667888638ab5a78674d0902aeb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "dc36b98e2359f7e37c40e285a18f17737d27633e1d0d6084bef93f2119f5d9a3"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "cbc48c30981586e1ad6f171375a3ea7e818e1d3b926bcfd148274ef29cc7bdb9"
+    root_url "https://github.com/yama6a/homebrew-tap/releases/download/stbox-5.1.35"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "10a360b72835d925e2586104f75c97c92acba4d0d512894a117342f12f6b9b49"
+    sha256 cellar: :any_skip_relocation, ventura:      "5301175d0fd40c16462bb3fd67cd5b1dd03412121436b9aec82ec05d544fcacb"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "a499cd9f641dd3909352ef487ccbed536a0cce81a3400081d8598648d0059f08"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "f08c38beb5062a9cdf6621e170949fa310ae9c8b3b56097b5a9da05d054aae74"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/yama6a/subtitle-toolbox-go/releases/download/v5.1.34/stbox_5.1.34_darwin_arm64.tar.gz"
-      sha256 "3882349cde87969cccac73ef876e414d146412c7b21ffc27e94d3b235449a9cb"
+      url "https://github.com/yama6a/subtitle-toolbox-go/releases/download/v5.1.35/stbox_5.1.35_darwin_arm64.tar.gz"
+      sha256 "be1d614106f41a4aae7186946b41147fbf1c4c021ba1cb8b0b42d0e32d4135fc"
     end
     on_intel do
-      url "https://github.com/yama6a/subtitle-toolbox-go/releases/download/v5.1.34/stbox_5.1.34_darwin_amd64.tar.gz"
-      sha256 "921ddc0f197f66c86915966f8c86d316b88de5a888f5619809749f56c5638a09"
+      url "https://github.com/yama6a/subtitle-toolbox-go/releases/download/v5.1.35/stbox_5.1.35_darwin_amd64.tar.gz"
+      sha256 "019b3c4d5a8690f13ab3cb38c8af01164ad32b67a476fe54be3598426d766e58"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yama6a/subtitle-toolbox-go/releases/download/v5.1.34/stbox_5.1.34_linux_arm64.tar.gz"
-      sha256 "3a4390f2d5b21adf031feeb20aa5e5fe4fbee1681ff8d312d1a5faab0cd5d095"
+      url "https://github.com/yama6a/subtitle-toolbox-go/releases/download/v5.1.35/stbox_5.1.35_linux_arm64.tar.gz"
+      sha256 "08194813900c24d89e77bb29b786934bdd1e94b56c2509c140e06b90b9dfdb99"
     end
     on_intel do
-      url "https://github.com/yama6a/subtitle-toolbox-go/releases/download/v5.1.34/stbox_5.1.34_linux_amd64.tar.gz"
-      sha256 "ef5293e1b8074025ddbd806be460b2739632edef28d34e13b0b43abc0522b22e"
+      url "https://github.com/yama6a/subtitle-toolbox-go/releases/download/v5.1.35/stbox_5.1.35_linux_amd64.tar.gz"
+      sha256 "d66a3414e3541e584cd7d0d7ffa28c5608b9aceb872ed79c8d72fca110d9907b"
     end
   end
 
